@@ -7,7 +7,7 @@ Class UML diagrams, UML diagram report, log file, and old planning document.
 
 Source Code: https://github.com/Miguel-Graham/EECS3311_Group_Project_Workspace/tree/main/Hotel%20Property%20Management%20System/src/application
 
-System Architecture: 
+System Architecture: https://github.com/Miguel-Graham/EECS3311_Group_Project_Workspace/blob/main/ARCHITECTURE%20SKETCH.pdf
 
 Class UML Diagrams: https://github.com/Miguel-Graham/EECS3311_Group_Project_Workspace/blob/main/class_diagrams.drawio.png
 
