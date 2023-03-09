@@ -10,7 +10,7 @@ In Iteration 1, a user was able to create, find, and update a reservation using 
 The user login feature is now the first screen that appears once the application is launched. Once the user's credentials are verified, it allows access to the reservation screen, for the time being. This will change and will be dependent on the position of the user logging in to the system. Depending on which department they work in (e.g., Reservations, Front Desk, Housekeeping), the appropriate screen will appear after logging in. These additional screens/functionalities are to be implemented in the next iteration. 
 The HPMS is now functional with the use of a real mySQL database as opposed to stubs used in the previous iteration. All data that is collected and saved now uses the database to store and retrieve the data (e.g., user login, reservation details). The transition from stubs to the real database was more challenging than initially thought.
 The additional user story from the client team was a simple but essential feature of the application. Sensitive information such as customer credit card details should have limited access/viewability by application users. 
-Overall, although the team wishes to have delivered more on additional user stories,  diligently and cohesively to deliver on Iteration 2.
+Overall, although the team wishes to have delivered more on additional user stories, the team worked diligently and cohesively to deliver on Iteration 2.
 
 Source Code: https://github.com/Miguel-Graham/EECS3311_Group_Project_Workspace/tree/main/Hotel%20Property%20Management%20System/src/application
 
