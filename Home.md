@@ -24,4 +24,4 @@ Log File: https://github.com/Miguel-Graham/EECS3311_Group_Project_Workspace/blob
 
 Old Planning Document: https://github.com/Miguel-Graham/EECS3311_Group_Project_Workspace/blob/main/Planning%20Document.pdf
 
-
+Updated Planning Document: https://github.com/Miguel-Graham/EECS3311_Group_Project_Workspace/blob/main/Updated%20Planning%20Document.pdf
